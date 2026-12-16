@@ -7,7 +7,7 @@ TurfBook is a native Android application built to streamline sports turf discove
 ---
 
 ### 📱 Download & Test the App
-* **Latest Android APK:** [Download from GitHub Actions Artifacts](#) *(Update this link once your Actions build finishes)*
+* **Latest Android APK:** https://github.com/Srivathsan-404/Turf-app/releases/tag/v1.0.0
 * **Figma Design System:** [View Interactive Figma Prototype](#)
 
 ---
