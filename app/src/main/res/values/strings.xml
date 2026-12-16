@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">TurfPulse</string>
+    <string name="onboarding_title">What would you like to\ndo today?</string>
+    <string name="onboarding_subtitle">Pick a path to jump right in</string>
+    <string name="onboarding_check_app">Just wanna check the app ;)</string>
+    <string name="home_greeting">Hey Ajith, ready to play?</string>
+    <string name="search_placeholder">Search venues, sports or games</string>
+    <string name="your_next_game">YOUR NEXT GAME</string>
+    <string name="invite_friends">Invite friends</string>
+    <string name="view_ticket">View ticket</string>
+    <string name="limited_time_offer">LIMITED TIME OFFER</string>
+    <string name="promo_headline">Save 50% in Tambaram!</string>
+    <string name="claim_offer">Claim Offer</string>
+    <string name="turf_stations_near_you">Turf Stations Near You</string>
+    <string name="view_map">View map</string>
+    <string name="popular_stations">Popular Stations</string>
+    <string name="see_all">See all</string>
+    <string name="turf_details_title">Turf Details</string>
+    <string name="about_this_turf">About This Turf</string>
+    <string name="book_now">Book Now</string>
+</resources>

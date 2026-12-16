@@ -1,0 +1,28 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val DeepPlum = Color(0xFF281930)
+val DeepPlumDarker = Color(0xFF1E1225)
+val PlumSurfaceDark = Color(0xFF3A2844)
+val RoyalMauve = Color(0xFF6E4E77)
+val RoyalMauvePressed = Color(0xFF5A3D62)
+val LavenderAccent = Color(0xFFCBB4E6)
+val SoftLavenderBg = Color(0xFFF5F2F8)
+val SoftLavenderSurface = Color(0xFFF8F6FA)
+val SubtleBorder = Color(0xFFECE7F2)
+val InkDark = Color(0xFF211428)
+val InkMuted = Color(0xFF7B7282)
+val InkSubtle = Color(0xFF5D5366)
+val WarmGold = Color(0xFFF4B740)
+val EmeraldFresh = Color(0xFF2E9E6B)
+val CoralHeart = Color(0xFFE04868)
+val ScrimTop = Color(0xCC241C2B)
+val ScrimMid = Color(0x99241C2B)
+val ScrimBottom = Color(0xEE18111E)
+val BookSlotDark = Color(0xFF231733)
+val BookSlotAccent = Color(0xFF2E1F42)
+val BookSlotTint = Color(0xFFEEEAF5)
+val MutedCalendarText = Color(0xFFB5AEBF)
+val GlassCardFill = Color(0x733A3142)
+val GlassCardBorder = Color(0x2EFFFFFF)

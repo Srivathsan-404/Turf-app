@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer pitch rounded frame within 66dp safe zone (24..84) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,27 L78,27 A5,5 0 0 1 83,32 L83,76 A5,5 0 0 1 78,81 L30,81 A5,5 0 0 1 25,76 L25,32 A5,5 0 0 1 30,27 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.2" />
+    <!-- Halfway line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M25,54 L83,54"
+        android:strokeColor="#D9C5EC"
+        android:strokeWidth="3.0" />
+    <!-- Center circle filled crest -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,43 A11,11 0 1 1 53.99,43 Z" />
+    <!-- Inner pitch dot -->
+    <path
+        android:fillColor="#6D4A7A"
+        android:pathData="M54,49.5 A4.5,4.5 0 1 1 53.99,49.5 Z" />
+    <!-- Top & bottom goal penalty arcs -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,27 L43,34 L65,34 L65,27"
+        android:strokeColor="#D9C5EC"
+        android:strokeWidth="3.0"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,81 L43,74 L65,74 L65,81"
+        android:strokeColor="#D9C5EC"
+        android:strokeWidth="3.0"
+        android:strokeLineJoin="round" />
+</vector>

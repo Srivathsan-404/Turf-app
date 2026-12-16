@@ -1,0 +1,6 @@
+{
+  "name": "TurfPulse",
+  "description": "Discover and book nearby sports turfs, join local matches, and explore station facilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
